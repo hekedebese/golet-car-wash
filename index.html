@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gölet Car Wash | Bahçeşehir oto yıkama ve detaylı temizlik</title>
+  <meta name="description" content="Bahçeşehir Gölet'te iç-dış oto yıkama, koltuk temizleme, pasta cila ve seramik kaplama. Her gün 09:30'dan itibaren açık. Fiyatı WhatsApp'tan sorun.">
+  <meta name="theme-color" content="#0B0C14">
+  <!-- Демо для показа владельцу: в поисковиках не индексировать -->
+  <meta name="robots" content="noindex, nofollow">
+  <!--
+    Что менять, когда сайт станет боевым:
+      905418118744  номер с Google Maps, он же WhatsApp (не проверено, есть ли на нём WhatsApp): тут и в js/main.js (WA)
+      часы работы   таблица в блоке #adres, JSON-LD ниже и HOURS в js/main.js
+      4,8 / 70      рейтинг и число отзывов с Google Maps на 17.12.2026
+    Стоковые фото: hero (Burst), s-seat / s-polish / s-ceramic (StockSnap, CC0).
+    Остальные фото реальные, из их Google Maps и Instagram, номера машин закрашены.
+  -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hekedebese.github.io/golet-car-wash/">
+  <meta property="og:title" content="Gölet Car Wash | Bahçeşehir oto yıkama">
+  <meta property="og:description" content="İç-dış yıkama, koltuk temizleme, pasta cila ve seramik kaplama. Fiyatı WhatsApp'tan sorun.">
+  <meta property="og:image" content="https://hekedebese.github.io/golet-car-wash/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="tr_TR">
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&amp;family=Sofia+Sans+Extra+Condensed:wght@700;800&amp;family=Sofia+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/hero.jpg" media="(min-width: 800px)">
+  <link rel="preload" as="image" href="img/hero-m.jpg" media="(max-width: 799px)">
+  <link rel="stylesheet" href="css/style.css?v=4">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoWash",
+    "name": "Gölet Car Wash Oto Yıkama",
+    "telephone": "+905418118744",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Bahçeşehir 1. Kısım, Doğa Parkı Cd 32/1",
+      "addressLocality": "Başakşehir",
+      "addressRegion": "İstanbul",
+      "postalCode": "34488",
+      "addressCountry": "TR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 41.0676573, "longitude": 28.6902418 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Sunday"], "opens": "09:30", "closes": "21:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:30", "closes": "21:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:30", "closes": "22:00" }
+    ],
+    "hasMap": "https://maps.app.goo.gl/cVFNyTcbi7cUNfVC9",
+    "sameAs": ["https://www.instagram.com/goletcarwash/"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="header" id="header">
+    <a href="#top" class="logo" aria-label="Gölet Car Wash, sayfanın başı">
+      <img src="img/logo.png" alt="" width="52" height="52"><span>Gölet <i>Car Wash</i></span>
+    </a>
+    <nav class="header__nav" aria-label="Ana menü">
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#yorumlar">Yorumlar</a>
+      <a href="#araclar">Araçlar</a>
+      <a href="#fiyat">Fiyat sor</a>
+      <a href="#adres">Adres</a>
+    </nav>
+    <a href="tel:+905418118744" class="header__tel"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>0541 811 87 44</a>
+    <button type="button" class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </header>
+
+  <!-- Мобильное меню лежит вне шапки, чтобы её стили его не зажимали -->
+  <div class="menu" id="menu" hidden>
+    <a href="#hizmetler">Hizmetler</a>
+    <a href="#yorumlar">Yorumlar</a>
+    <a href="#araclar">Araçlar</a>
+    <a href="#fiyat">Fiyat sor</a>
+    <a href="#adres">Adres ve saatler</a>
+    <a href="tel:+905418118744" class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>0541 811 87 44</a>
+  </div>
+
+  <main id="top">
+
+    <!-- ПЕРВЫЙ ЭКРАН: что это, открыто ли, где, хорошие ли -->
+    <section class="hero">
+      <picture class="hero__pic">
+        <source media="(min-width: 800px)" srcset="img/hero.jpg" width="2400" height="1563">
+        <img src="img/hero-m.jpg" alt="Boyası parlayan turuncu spor araba" width="1080" height="908">
+      </picture>
+      <div class="hero__text wrap">
+        <h1>Kirli girer, <em><span>pırıl pırıl</span> çıkar.</em></h1>
+        <p class="hero__lead">Bahçeşehir Gölet'te iç-dış yıkama, koltuk temizleme, pasta cila ve seramik kaplama.</p>
+        <div class="btns">
+          <a class="btn" href="https://wa.me/905418118744" data-wa="Merhaba, iç-dış yıkama için fiyat öğrenmek istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>WhatsApp'tan fiyat sor</a>
+          <a class="btn btn--line" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.0676573,28.6902418" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M20.5 3.5 3.5 10.6l7 2.9 2.9 7z"/></svg>Yol tarifi</a>
+        </div>
+        <ul class="facts">
+          <li data-status><b><i class="dot"></i><span data-status-main>Her gün 09:30'da açılır</span></b><span data-status-sub>Cumartesi 22:00'ye kadar</span></li>
+          <li><a href="#yorumlar"><b>4,8 <span class="stars" aria-hidden="true">★</span></b><span>Google'da 70 yorum</span></a></li>
+          <li><a href="#adres"><b>Bahçeşehir 1. Kısım</b><span>Katlı otoparkın yanı</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- УСЛУГИ: от проблемы к услуге -->
+    <section class="section wrap" id="hizmetler">
+      <h2 class="tube">Arabanızın derdi ne?</h2>
+      <p class="lead">Size uyanı seçin. WhatsApp'ta sorunuz hazır açılır, fiyatı oradan öğrenirsiniz.</p>
+
+      <div class="wash">
+        <div class="wash__text">
+          <h3>Araba kirlendi</h3>
+          <b>İç-dış yıkama</b>
+          <p>Köpük, elle yıkama, durulama, kurulama ve iç temizlik.</p>
+          <blockquote><p>“…iç-dış 800TL fiyat olarak da bence oldukça uygun.”</p><footer><span class="stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</span> Esra K. <span>Google, Kasım 2026</span></footer></blockquote>
+          <a class="btn" href="https://wa.me/905418118744" data-wa="Merhaba, iç-dış yıkama için fiyat öğrenmek istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>Yıkama fiyatı sor</a>
+        </div>
+        <ol class="wash__steps">
+          <li><img src="img/wash-foam.jpg" alt="Köpükle kaplanmış araba" width="560" height="840" loading="lazy"><span>Köpük</span></li>
+          <li><img src="img/wash-hand.jpg" alt="Araba yumuşak eldivenle elle yıkanıyor" width="560" height="840" loading="lazy"><span>Elle yıkama</span></li>
+          <li><img src="img/wash-rinse.jpg" alt="Araba basınçlı suyla durulanıyor" width="560" height="840" loading="lazy"><span>Durulama</span></li>
+        </ol>
+      </div>
+
+      <div class="cards">
+        <a class="card" href="https://wa.me/905418118744" data-wa="Merhaba, koltuk temizleme için fiyat öğrenmek istiyorum." target="_blank" rel="noopener"><img src="img/s-seat.jpg" alt="Temiz, açık renk deri koltuklar" width="900" height="675" loading="lazy"><span class="card__body"><span class="card__h">Koltuklar lekeli</span><b>Koltuk temizleme</b><span class="card__p">Koltuk ve döşemedeki leke ile kir temizlenir.</span><span class="ask"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>Fiyat sor</span></span></a>
+        <a class="card" href="https://wa.me/905418118744" data-wa="Merhaba, pasta cila için fiyat öğrenmek istiyorum." target="_blank" rel="noopener"><img src="img/s-polish.jpg" alt="Parlak siyah kaput" width="900" height="675" loading="lazy"><span class="card__body"><span class="card__h">Boya matlaştı</span><b>Pasta cila</b><span class="card__p">Yıkama izleri ve ince çizikler azalır, parlaklık geri gelir.</span><span class="ask"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>Fiyat sor</span></span></a>
+        <a class="card" href="https://wa.me/905418118744" data-wa="Merhaba, seramik kaplama / boya koruma için fiyat öğrenmek istiyorum." target="_blank" rel="noopener"><img src="img/s-ceramic.jpg" alt="Boya üzerinde boncuklanan su damlaları" width="900" height="675" loading="lazy"><span class="card__body"><span class="card__h">Boya yeni kalsın</span><b>Seramik kaplama, boya koruma</b><span class="card__p">Boyanın üstüne koruyucu kat uygulanır, kir zor tutunur.</span><span class="ask"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>Fiyat sor</span></span></a>
+      </div>
+
+      <ul class="rows">
+        <li><a class="row" href="https://wa.me/905418118744" data-wa="Merhaba, detaylı temizlik için fiyat öğrenmek istiyorum." target="_blank" rel="noopener"><span><span class="row__h">İçi dışı baştan aşağı temizlensin</span><b>Detaylı temizlik</b></span><span class="ask"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>Fiyat sor</span></a></li>
+        <li><a class="row" href="https://wa.me/905418118744" data-wa="Merhaba, buhar temizleme için fiyat öğrenmek istiyorum." target="_blank" rel="noopener"><span><span class="row__h">Kir derine işlemiş</span><b>Buhar temizleme</b></span><span class="ask"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>Fiyat sor</span></a></li>
+        <li><a class="row" href="https://wa.me/905418118744" data-wa="Merhaba, motor temizleme için fiyat öğrenmek istiyorum." target="_blank" rel="noopener"><span><span class="row__h">Motor bölümü yağlı, tozlu</span><b>Motor temizleme</b></span><span class="ask"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>Fiyat sor</span></a></li>
+        <li><a class="row" href="https://wa.me/905418118744" data-wa="Merhaba, cam filmi için fiyat öğrenmek istiyorum." target="_blank" rel="noopener"><span><span class="row__h">Güneş içeriyi ısıtıyor</span><b>Cam filmi</b></span><span class="ask"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>Fiyat sor</span></a></li>
+      </ul>
+    </section>
+
+    <!-- ОТЗЫВЫ = ответы на страхи клиента. Крупно выдержка, в «Yorumun tamamı» текст дословно с Google Maps -->
+    <section class="section section--alt" id="yorumlar">
+      <div class="wrap answers">
+        <div class="answers__side">
+          <h2 class="tube">Sorunuzu müşteriler yanıtlasın</h2>
+          <a class="score" href="https://maps.app.goo.gl/cVFNyTcbi7cUNfVC9" target="_blank" rel="noopener">
+            <b>4,8</b>
+            <span><span class="stars" aria-hidden="true">★★★★★</span>Google'da 70 yorum<u>Hepsini oku</u></span>
+          </a>
+        </div>
+        <ul class="answers__list">
+          <li class="qa"><h3>Fiyatlar nasıl?</h3><blockquote><p>“Bahçeşehir geneline kıyasla fiyatları da gayet makul.”</p></blockquote><p class="qa__by"><span class="stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</span> DS Türk <span>Google, Ekim 2026</span></p><details><summary>Yorumun tamamı</summary><p>Aracımı bugün iç dış yıkama için getirdim, bu ikinci gelişim ve yine çok memnun kaldım. Gerçekten özenli, güvenilir ve işini hakkıyla yapan bir işletme. Bahçeşehir geneline kıyasla fiyatları da gayet makul. Emeklerinize sağlık, gönül rahatlığıyla tercih edebilirsiniz.</p></details></li>
+          <li class="qa"><h3>Boyam çizilir mi?</h3><blockquote><p>“Mikrofiber fırça ile aracı çizmeden özenle yıkıyorlar, şampuanları güzel.”</p></blockquote><p class="qa__by"><span class="stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</span> Recep A. <span>Google, Temmuz 2026</span></p><details><summary>Yorumun tamamı</summary><p>Uzun süredir bahçeşehir çevresinde farklı oto yıkama işletmelerini deneyimledim, en memnun kaldıklarımdan birisi oldu. Mikrofiber fırça ile aracı çizmeden özenle yıkıyorlar, şampuanları güzel. Kurulama ve iç temizlikte de oldukça özenli davrandılar. Amaçları parayı alıp göndermek değil memnun kalmanızı sağlıyorlar. Ücretler makul, SUV boyutunda araçlar iç-dış 800 TL.</p></details></li>
+          <li class="qa"><h3>Gerçekten temizleniyor mu?</h3><blockquote><p>“İşini hakkıyla yapan bir işletme. Resmen arabanın eli yüzü açıldı.”</p></blockquote><p class="qa__by"><span class="stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</span> Esra K. <span>Google, Kasım 2026</span></p><details><summary>Yorumun tamamı</summary><p>Aracımı uzun zamandır iç ve dış yıkatmaya vakit bulamıyordum. Bir arkadaşımın tavsiyesi üzerine deneme şansım oldu. İşini hakkıyla yapan bir işletme. Resmen arabanın eli yüzü açıldı. İlgilenen herkese çok teşekkür ederim çok memnun kaldım iç-dış 800TL fiyat olarak da bence oldukça uygun. Tekrar ellerinize sağlık, hayırlı işler</p></details></li>
+          <li class="qa"><h3>Beklerken ne yapacağım?</h3><blockquote><p>“…bekleme alanı ve ikramlarını çok beğendim…”</p></blockquote><p class="qa__by"><span class="stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</span> Oktay A. <span>Google, Temmuz 2026</span></p><details><summary>Yorumun tamamı</summary><p>Temizlik ve personel ilği ve alakası süper çok memnun kaldım bekleme alanı ve ikramlarını çok beğendim gitmenizi tavsiye ederim mutlaka geçerken uğrayın pişman olmazsınız Gölet Car Wash Oto Yıkama Ailesine Teşekkür ederim</p></details></li>
+          <li class="qa"><h3>Arabada eşyam kalırsa?</h3><blockquote lang="en"><p>“…I forgot my car mats […] the guys have taken care of them and kept them separate for me…”</p></blockquote><p class="qa__by"><span class="stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</span> Mohammad Adeel T. <span>Google, Aralık 2026</span></p><details><summary>Yorumun tamamı</summary><p lang="en">They cleaned very well and I forgot my car mats and went to get them after a week expecting that they would have been lost but was pleasantly surprised that the guys have taken care of them and kept them separate for me to collect whenever</p></details></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- МАШИНЫ: реальные фото из их бокса -->
+    <section class="section" id="araclar">
+      <div class="wrap">
+        <h2 class="tube">Arabasını buraya bırakanlar</h2>
+        <p class="lead">Bu kareler bizim boksta çekildi. Plakaları gizledik.</p>
+      </div>
+      <ul class="cars wrap" aria-label="Yıkanan araçların fotoğrafları">
+        <li><figure><img src="img/c-porsche.jpg" alt="Porsche Taycan, Gölet Car Wash boksunda" width="600" height="848" loading="lazy"><figcaption>Porsche Taycan</figcaption></figure></li>
+        <li><figure><img src="img/c-audi.jpg" alt="Audi A4, Gölet Car Wash boksunda" width="720" height="1017" loading="lazy"><figcaption>Audi A4</figcaption></figure></li>
+        <li><figure><img src="img/c-tesla.jpg" alt="Tesla Model Y, Gölet Car Wash boksunda" width="720" height="1017" loading="lazy"><figcaption>Tesla Model Y</figcaption></figure></li>
+        <li><figure><img src="img/c-mercedes.jpg" alt="Mercedes-Benz, Gölet Car Wash boksunda" width="600" height="848" loading="lazy"><figcaption>Mercedes-Benz</figcaption></figure></li>
+        <li><figure><img src="img/c-golf.jpg" alt="Volkswagen Golf, Gölet Car Wash boksunda" width="600" height="848" loading="lazy"><figcaption>Volkswagen Golf</figcaption></figure></li>
+      </ul>
+      <p class="wrap more"><a href="https://www.instagram.com/goletcarwash/" target="_blank" rel="noopener">Videolar Instagram'da: @goletcarwash</a></p>
+    </section>
+
+    <!-- ЗАЯВКА: три тапа -> готовое сообщение -->
+    <section class="section section--alt" id="fiyat">
+      <div class="wrap ask-grid">
+        <form id="form">
+          <h2 class="tube">Üç dokunuşta fiyat sorun</h2>
+          <fieldset>
+            <legend>Aracınız</legend>
+            <div class="chips"><label><input type="radio" name="arac" value="Otomobil" checked><span>Otomobil</span></label><label><input type="radio" name="arac" value="SUV"><span>SUV</span></label><label><input type="radio" name="arac" value="Minivan / ticari"><span>Minivan / ticari</span></label></div>
+          </fieldset>
+          <fieldset>
+            <legend>Ne yapılsın? <small>birden fazla seçebilirsiniz</small></legend>
+            <div class="chips"><label><input type="checkbox" name="is" value="İç-dış yıkama" checked><span>İç-dış yıkama</span></label><label><input type="checkbox" name="is" value="Detaylı temizlik"><span>Detaylı temizlik</span></label><label><input type="checkbox" name="is" value="Koltuk temizleme"><span>Koltuk temizleme</span></label><label><input type="checkbox" name="is" value="Pasta cila"><span>Pasta cila</span></label><label><input type="checkbox" name="is" value="Seramik kaplama"><span>Seramik kaplama</span></label><label><input type="checkbox" name="is" value="Boya koruma"><span>Boya koruma</span></label><label><input type="checkbox" name="is" value="Buhar temizleme"><span>Buhar temizleme</span></label><label><input type="checkbox" name="is" value="Motor temizleme"><span>Motor temizleme</span></label><label><input type="checkbox" name="is" value="Cam filmi"><span>Cam filmi</span></label></div>
+          </fieldset>
+          <fieldset>
+            <legend>Ne zaman?</legend>
+            <div class="chips"><label><input type="radio" name="gun" value="Bugün" checked><span>Bugün</span></label><label><input type="radio" name="gun" value="Yarın"><span>Yarın</span></label><label><input type="radio" name="gun" value="Hafta sonu"><span>Hafta sonu</span></label><label><input type="radio" name="gun" value="Fark etmez"><span>Fark etmez</span></label></div>
+          </fieldset>
+        </form>
+        <div class="chat">
+          <div class="chat__head"><img src="img/logo.png" alt="" width="40" height="40"><span><b>Gölet Car Wash</b>0541 811 87 44</span></div>
+          <p class="chat__bubble" id="preview" aria-live="polite">Merhaba! Aracım: Otomobil. İstediğim işlem: İç-dış yıkama. Fiyat ne kadar, müsait saatiniz var mı?</p>
+          <button type="submit" form="form" class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>WhatsApp'ta aç</button>
+          <p class="chat__note">Mesajı göndermeden önce değiştirebilirsiniz. Aramak isterseniz: <a href="tel:+905418118744">0541 811 87 44</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- АДРЕС -->
+    <section class="section wrap" id="adres">
+      <h2 class="tube">Katlı otoparkın hemen yanında</h2>
+      <div class="place">
+        <figure class="place__photo">
+          <img src="img/sign.jpg" alt="Gölet Car Wash tabelası ve girişi" width="1080" height="860" loading="lazy">
+          <figcaption>Bu tabelayı gördüyseniz doğru yerdesiniz.</figcaption>
+        </figure>
+        <div class="place__info">
+          <address>Bahçeşehir 1. Kısım, Doğa Parkı Cd 32/1<br>34488 Başakşehir / İstanbul</address>
+          <div class="btns">
+            <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.0676573,28.6902418" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M20.5 3.5 3.5 10.6l7 2.9 2.9 7z"/></svg>Yol tarifi al</a>
+            <a class="btn btn--line" href="tel:+905418118744"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Ara</a>
+          </div>
+          <table class="hours" id="hours">
+            <caption>Çalışma saatleri</caption>
+            <tbody>
+              <tr data-day="1"><th scope="row">Pazartesi</th><td>09:30 – 21:00</td></tr>
+              <tr data-day="2"><th scope="row">Salı</th><td>09:30 – 21:00</td></tr>
+              <tr data-day="3"><th scope="row">Çarşamba</th><td>09:30 – 21:00</td></tr>
+              <tr data-day="4"><th scope="row">Perşembe</th><td>09:30 – 21:00</td></tr>
+              <tr data-day="5"><th scope="row">Cuma</th><td>09:30 – 21:30</td></tr>
+              <tr data-day="6"><th scope="row">Cumartesi</th><td>09:30 – 22:00</td></tr>
+              <tr data-day="0"><th scope="row">Pazar</th><td>09:30 – 21:00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="place__map">
+          <iframe title="Gölet Car Wash haritada" src="https://maps.google.com/maps?cid=17777360041213090547&amp;z=17&amp;hl=tr&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <a href="#top" class="logo" aria-label="Sayfanın başına dön"><img src="img/logo.png" alt="" width="52" height="52" loading="lazy"><span>Gölet <i>Car Wash</i></span></a>
+      <p><a href="tel:+905418118744">0541 811 87 44</a><a href="https://www.instagram.com/goletcarwash/" target="_blank" rel="noopener">@goletcarwash</a><a href="https://maps.app.goo.gl/cVFNyTcbi7cUNfVC9" target="_blank" rel="noopener">Google Haritalar</a></p>
+      <small>Demo: bu sayfa Gölet Car Wash için hazırlanmış bir tasarım örneğidir, resmi web sitesi değildir.</small>
+    </div>
+  </footer>
+
+  <!-- Нижняя панель на телефоне -->
+  <div class="dock" id="dock">
+    <a href="tel:+905418118744"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Ara</a>
+    <a class="dock__main" href="https://wa.me/905418118744" data-wa="Merhaba, iç-dış yıkama için fiyat öğrenmek istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>Fiyat sor</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=41.0676573,28.6902418" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M20.5 3.5 3.5 10.6l7 2.9 2.9 7z"/></svg>Yol tarifi</a>
+  </div>
+
+  <script src="js/main.js?v=4"></script>
+</body>
+</html>
