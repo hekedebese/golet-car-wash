@@ -13,24 +13,25 @@
       905418118744  номер с Google Maps, он же WhatsApp (не проверено, есть ли на нём WhatsApp): тут и в js/main.js (WA)
       часы работы   таблица в блоке #adres, JSON-LD ниже и HOURS в js/main.js
       4,8 / 70      рейтинг и число отзывов с Google Maps на 17.12.2026
-    Стоковые фото: hero (Burst), s-seat / s-polish / s-ceramic (StockSnap, CC0).
+    Машина на первом экране (hero-taycan) сгенерирована в Gemini.
+    Стоковые фото: s-seat / s-polish / s-ceramic (StockSnap, CC0).
     Остальные фото реальные, из их Google Maps и Instagram, номера машин закрашены.
   -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hekedebese.github.io/golet-car-wash/">
   <meta property="og:title" content="Gölet Car Wash | Bahçeşehir oto yıkama">
   <meta property="og:description" content="İç-dış yıkama, koltuk temizleme, pasta cila ve seramik kaplama. Fiyatı WhatsApp'tan sorun.">
-  <meta property="og:image" content="https://hekedebese.github.io/golet-car-wash/img/og.jpg">
+  <meta property="og:image" content="https://hekedebese.github.io/golet-car-wash/img/og-taycan.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="tr_TR">
   <link rel="icon" href="img/logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&amp;family=Sofia+Sans+Extra+Condensed:wght@700;800&amp;family=Sofia+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="img/hero.jpg" media="(min-width: 800px)">
-  <link rel="preload" as="image" href="img/hero-m.jpg" media="(max-width: 799px)">
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/hero-taycan.jpg" media="(min-width: 960px)">
+  <link rel="preload" as="image" href="img/hero-taycan-m.jpg" media="(max-width: 959px)">
+  <link rel="stylesheet" href="css/style.css?v=5">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -89,8 +90,8 @@
     <!-- ПЕРВЫЙ ЭКРАН: что это, открыто ли, где, хорошие ли -->
     <section class="hero">
       <picture class="hero__pic">
-        <source media="(min-width: 800px)" srcset="img/hero.jpg" width="2400" height="1563">
-        <img src="img/hero-m.jpg" alt="Boyası parlayan turuncu spor araba" width="1080" height="908">
+        <source media="(min-width: 960px)" srcset="img/hero-taycan.jpg" width="2400" height="1600">
+        <img src="img/hero-taycan-m.jpg" alt="Yeni yıkanmış beyaz Porsche Taycan" width="1200" height="915">
       </picture>
       <div class="hero__text wrap">
         <h1>Kirli girer, <em><span>pırıl pırıl</span> çıkar.</em></h1>
@@ -117,7 +118,6 @@
           <h3>Araba kirlendi</h3>
           <b>İç-dış yıkama</b>
           <p>Köpük, elle yıkama, durulama, kurulama ve iç temizlik.</p>
-          <blockquote><p>“…iç-dış 800TL fiyat olarak da bence oldukça uygun.”</p><footer><span class="stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</span> Esra K. <span>Google, Kasım 2026</span></footer></blockquote>
           <a class="btn" href="https://wa.me/905418118744" data-wa="Merhaba, iç-dış yıkama için fiyat öğrenmek istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>Yıkama fiyatı sor</a>
         </div>
         <ol class="wash__steps">
@@ -254,6 +254,6 @@
     <a href="https://www.google.com/maps/dir/?api=1&amp;destination=41.0676573,28.6902418" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M20.5 3.5 3.5 10.6l7 2.9 2.9 7z"/></svg>Yol tarifi</a>
   </div>
 
-  <script src="js/main.js?v=4"></script>
+  <script src="js/main.js?v=5"></script>
 </body>
 </html>
