@@ -97,7 +97,7 @@ function message() {
   const fd = new FormData(form);
   const jobs = fd.getAll("is");
   return [
-    `Merhaba! Aracım: ${fd.get("arac")}.`,
+    `Merhaba, aracım: ${fd.get("arac")}.`,
     jobs.length ? `İstediğim işlem: ${jobs.join(", ")}.` : "",
     WHEN[fd.get("gun")],
     "Fiyat ne kadar, müsait saatiniz var mı?",
